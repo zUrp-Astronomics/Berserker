@@ -8,7 +8,8 @@ all its products.
 |---|---|---|
 | `zurp.yml` | the product sheet: name, tagline, slogan, section, status, description, accent colour | the website, the organisation README |
 | `berserker.webp` | the poster, 1254 × 1254 | the website, the README header |
-| `berserker-v2.1-3d.webp` | Berserker v2.1, 3D view | the README |
+| `berserker-v2.1-3d.webp` | Berserker v2.1, 3D view | the README, the manual |
+| `manual/` | the product manual, a single tab: `overview.en.md` (Overview) | the website, product page |
 
 Images here are WebP copies sized for display. Their full-size originals stay where they are produced: `2_Hardware/Berserker_v2.1_3D-view.png`.
 

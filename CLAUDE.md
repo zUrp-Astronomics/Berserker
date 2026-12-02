@@ -13,8 +13,12 @@ mécanique de l'ancienne itération **v2.1** : pas de code, pas de firmware, pas
 
 ## Conventions
 
-- `README.md`, `9_Assets/`, `LICENSE`, `LICENSE-HARDWARE` et `.github/workflows/zurp-site.yml` sont
-  la vitrine de l'org zUrp-Astronomics, commune à tous ses produits : un ticket du projet n'y touche pas.
+- **Doc publique** : le projet écrit le fond de `README.md` (français puis anglais) et de `9_Assets/`
+  (fiche `zurp.yml`, manuel `manual/`, images) ; l'agence (l'architecte du site) en tient la forme,
+  selon le § 2 et le § 7 du kit de l'org (lien ci-dessous). Les blocs d'en-tête et de pied de page
+  du README ne se modifient pas. `LICENSE`, `LICENSE-HARDWARE` et `.github/workflows/zurp-site.yml`
+  restent hors de portée d'un ticket du projet. Le `status:` de `zurp.yml` ne change que sur
+  décision de l'humain.
 - L'arborescence `0_` à `9_` et le nommage des fichiers de carte sont définis au § 5 du kit de l'org :
   https://github.com/zUrp-Astronomics/.github/blob/main/readme-kit/README.md — s'y référer, ne pas
   les redéfinir ici.
