@@ -70,8 +70,7 @@ pas un kit (voir l'état ci-dessous).
 <p align="center"><img src="9_Assets/berserker-v2.1-3d.webp" alt="Berserker v2.1, vue 3D" width="500"></p>
 
 - `2_Hardware/` — la source de conception Fusion 360, les pièces STEP et la nomenclature mécanique.
-- `3_3D-Models/` — les pièces prêtes à imprimer (3MF) et leur G-code tranché pour une Prusa MK3S, en
-  PC et en PETG.
+- `3_3D-Models/` — les pièces prêtes à imprimer, en projets PrusaSlicer (3MF), en PC et en PETG.
 
 ## État et feuille de route
 
@@ -85,7 +84,7 @@ première release.
 | Dossier | Contenu |
 |---|---|
 | [`2_Hardware/`](2_Hardware/) | la mécanique hors carte : boîtier, pièces, sources de conception, nomenclature mécanique |
-| [`3_3D-Models/`](3_3D-Models/) | les fichiers prêts à imprimer (3MF) et leur G-code tranché |
+| [`3_3D-Models/`](3_3D-Models/) | les fichiers prêts à imprimer (3MF) |
 | [`9_Assets/`](9_Assets/) | la vitrine : fiche produit, affiche, images du README, et le manuel du produit ([`manual/`](9_Assets/manual/)) publié par le site |
 
 ## Licence
@@ -125,8 +124,7 @@ not a kit (see the status below).
 <p align="center"><img src="9_Assets/berserker-v2.1-3d.webp" alt="Berserker v2.1, 3D view" width="500"></p>
 
 - `2_Hardware/` — the Fusion 360 design source, the STEP parts and the mechanical bill of materials.
-- `3_3D-Models/` — the parts ready to print (3MF), and their G-code sliced for a Prusa MK3S, in PC
-  and PETG.
+- `3_3D-Models/` — the parts ready to print, as PrusaSlicer projects (3MF), in PC and PETG.
 
 ## Status & roadmap
 
@@ -139,7 +137,7 @@ bench, and they are not a kit. The new design lands here with its first release.
 | Folder | Contents |
 |---|---|
 | [`2_Hardware/`](2_Hardware/) | mechanics outside the board: enclosure, parts, design sources, mechanical BoM |
-| [`3_3D-Models/`](3_3D-Models/) | ready-to-print files (3MF) and their sliced G-code |
+| [`3_3D-Models/`](3_3D-Models/) | ready-to-print files (3MF) |
 | [`9_Assets/`](9_Assets/) | the showcase: product sheet, poster, README images, and the product manual ([`manual/`](9_Assets/manual/)) published by the website |
 
 ## License

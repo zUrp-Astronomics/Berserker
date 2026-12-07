@@ -9,9 +9,9 @@ all its products.
 | `zurp.yml` | the product sheet: name, tagline, slogan, section, status, description, accent colour | the website, the organisation README |
 | `berserker.webp` | the poster, 1254 × 1254 | the website, the README header |
 | `berserker-v2.1-3d.webp` | Berserker v2.1, 3D view | the README, the manual |
-| `manual/` | the product manual, a single tab: `overview.en.md` (Overview) | the website, product page |
+| `manual/` | the product manual, a single tab, Overview, in French and English: `overview.fr.md` and `overview.en.md` | the website, product page |
 
-Images here are WebP copies sized for display. Their full-size originals stay where they are produced: `2_Hardware/Berserker_v2.1_3D-view.png`.
+Images here are WebP copies sized for display. Their full-size originals stay where they are produced: `2_Hardware/Berserker-v2.1_3d-view.png`.
 
 The sheet is read and checked by the website at each build: its format is described in
 [`content/README.md`](https://github.com/zUrp-Astronomics/zurp-astronomics.github.io/blob/main/content/README.md)

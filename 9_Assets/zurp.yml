@@ -1,36 +1,54 @@
-# SOURCE: zurp-astronomics-site — fiche vitrine de Berserker, lue par le site zurp-astronomics.github.io
-# AUTHOR: engineer
-# DATE: 2026-10-06
-# STATUS: active — transcrite mot pour mot de src/data/products.ts (site @ main 008e19e, ticket #49)
+# Fiche vitrine de Berserker, lue par le site zurp-astronomics.github.io (readme-kit § 9).
 #
-# Sa place est 9_Assets/zurp.yml dans le dépôt du produit. Tant que le dépôt ne la porte pas, le
-# site la lit ici, dans content/products/berserker/, au même format et avec le même code de validation
-# (src/lib/catalog/read.mjs). Migrer le produit = déplacer ce dossier, tel quel, dans 9_Assets/.
+# Les textes du produit (tagline, category, description, posterAlt) s'écrivent par langue, `fr:` puis
+# `en:` : le site montre le français à un lecteur du français, l'anglais aux autres. Les champs du
+# moteur (name, section, status, poster) s'écrivent une seule fois ; slogan et accent aussi, montrés
+# tels quels à tout lecteur.
 #
 # Déduit, donc absent d'ici : le slug (nom du dossier, ou du dépôt, en minuscules → /berserker/), le
 # lien vers le dépôt (https://github.com/zUrp-Astronomics/berserker), la version
 # (tag de la dernière release GitHub), le rang dans sa section.
 
 name: Berserker
-tagline: >-
-  A harmonic equatorial mount in the ZWO AM3 class, fully 3D printed, at half the weight — built to
-  carry a C5 or a C6.
+tagline:
+  fr: >-
+    Une monture équatoriale harmonique de la classe ZWO AM3, entièrement imprimée en 3D, deux fois
+    plus légère — taillée pour porter un C5 ou un C6.
+  en: >-
+    A harmonic equatorial mount in the ZWO AM3 class, fully 3D printed, at half the weight — built to
+    carry a C5 or a C6.
 slogan: Forward to the stars
-category: Mount
+category:
+  fr: Monture
+  en: Mount
 section: mounts           # mounts | cameras | gadgets | future
 status: wip               # wip | future | released — décidé par l'humain, jamais déduit d'une release
 
 description:
-  - >-
-    Berserker is a state-of-the-art harmonic equatorial mount, 3D printed down to its core. Meant
-    for heavier payloads than Kaiju — a C5 or a C6, astrographs, long focal lengths.
-  - >-
-    Open hardware all the way down — BOM, STEP, G-code.
+  fr:
+    - >-
+      Berserker est une monture équatoriale harmonique de pointe, imprimée en 3D, noyau compris.
+      Faite pour des charges plus lourdes que Kaiju — un C5 ou un C6, des astrographes, de longues
+      focales.
+    - >-
+      Du matériel ouvert de bout en bout — nomenclature, STEP, 3MF.
+  en:
+    - >-
+      Berserker is a state-of-the-art harmonic equatorial mount, 3D printed down to its core. Meant
+      for heavier payloads than Kaiju — a C5 or a C6, astrographs, long focal lengths.
+    - >-
+      Open hardware all the way down — BOM, STEP, 3MF.
 
 poster: berserker.webp    # à côté de cette fiche — l'affiche série 2 (1254 × 1254)
-posterAlt: >-
-  Berserker poster on a worn, chipped cream plate: an orange-plated mechanical centaur archer with
-  antlers, glowing eyes and a mane of orange flames draws its bow and looses a laser arrow, hooves
-  on rocky ground, in front of the full moon, orange rays and blueprint sketches, above the slogan
-  “Forward to the stars”.
+posterAlt:
+  fr: >-
+    Affiche de Berserker sur une plaque crème usée et écaillée : un centaure archer mécanique au
+    blindage orange, avec des bois de cerf, des yeux luisants et une crinière de flammes orange, bande
+    son arc et décoche une flèche laser, les sabots sur un sol rocheux, devant la pleine lune, des
+    rayons orange et des esquisses de plans, au-dessus du slogan « Forward to the stars ».
+  en: >-
+    Berserker poster on a worn, chipped cream plate: an orange-plated mechanical centaur archer with
+    antlers, glowing eyes and a mane of orange flames draws its bow and looses a laser arrow, hooves
+    on rocky ground, in front of the full moon, orange rays and blueprint sketches, above the slogan
+    “Forward to the stars”.
 accent: '#f75404'         # couleur des rayons de l'affiche

@@ -1,6 +1,6 @@
 ---
 date: 2026-10-21
-last_revision: 2026-10-21
+last_revision: 2026-12-07
 status: active — Overview tab of the Berserker product page (readme-kit § 7)
 referenced_by: README.md (Repository layout), 9_Assets/README.md
 author: engineer
@@ -22,7 +22,7 @@ is frozen, and what it is good for.
 
 The design, in [`2_Hardware/`](../../2_Hardware/):
 
-- **The Fusion 360 source** of the whole mount, `Berserker_v2.1.f3d`.
+- **The Fusion 360 source** of the whole mount, `Berserker-v2.1_assembly.f3d`.
 - **The Vixen clamp** as a STEP part, with its PDF drawing.
 - **A 3D view** of the mount, the full-size original of the picture above.
 - **The mechanical bill of materials**, in plain text: the printed parts, in PETG and PC-CF; the
@@ -31,9 +31,9 @@ The design, in [`2_Hardware/`](../../2_Hardware/):
   and an aluminium Vixen plate machined by CNC.
 
 The printed parts, in [`3_3D-Models/`](../../3_3D-Models/): seven parts, each as a PrusaSlicer
-project (3MF) next to the G-code it was sliced into for a Prusa MK3S.
+project (3MF) that declares its material.
 
-| Part | File name | Material in the G-code |
+| Part | File name | Material in the 3MF project |
 |---|---|---|
 | base | `base` | PC |
 | lower body | `bas` | PC |
@@ -49,7 +49,7 @@ project (3MF) next to the G-code it was sliced into for a Prusa MK3S.
   with it: not its dimensions, not its parts, not its bill of materials.
 - **It was never validated.** Nothing in it was proven on real hardware.
 - **It is not a kit.** Do not build it. The files are kept as they were, for the record: they are not
-  corrected, updated or re-sliced.
+  corrected or updated.
 
 ## What you can do with it
 
