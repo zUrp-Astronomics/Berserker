@@ -39,16 +39,27 @@ description:
     - >-
       Open hardware all the way down — BOM, STEP, 3MF.
 
-poster: berserker.webp    # à côté de cette fiche — l'affiche série 2 (1254 × 1254)
+poster: berserker.webp    # à côté de cette fiche — centaure archer mécanique devant la lune (1254 × 1254)
 posterAlt:
   fr: >-
-    Affiche de Berserker sur une plaque crème usée et écaillée : un centaure archer mécanique au
-    blindage orange, avec des bois de cerf, des yeux luisants et une crinière de flammes orange, bande
-    son arc et décoche une flèche laser, les sabots sur un sol rocheux, devant la pleine lune, des
-    rayons orange et des esquisses de plans, au-dessus du slogan « Forward to the stars ».
+    Affiche de Berserker : un centaure archer mécanique, lancé au galop vers la droite, bande un
+    grand arc, prêt à tirer une flèche de lumière rouge orangé dont la pointe éclate en étoile. Son
+    blindage crème, riveté, laisse voir des articulations rondes et des pièces rouge orangé et bleu
+    nuit. Sa tête est un crâne de cheval à l'œil incandescent, coiffé de bois de cerf ; sa crinière et
+    sa queue flottent comme des flammes orange. Ses sabots foulent des nuages de poussière crème et
+    noirs, sur une pente qui descend vers la droite. Derrière lui, une énorme pleine lune crème, de
+    larges rayons orange et un ciel bleu nuit couvert de dessins techniques au trait clair. Affiche
+    de style rétro, en aplats, sur une plaque crème usée aux coins arrondis. En bas, le titre
+    « Berserker » en énormes lettres rouges sur fond noir, le slogan « Forward to the stars » et la
+    signature zUrp Astronomics.
   en: >-
-    Berserker poster on a worn, chipped cream plate: an orange-plated mechanical centaur archer with
-    antlers, glowing eyes and a mane of orange flames draws its bow and looses a laser arrow, hooves
-    on rocky ground, in front of the full moon, orange rays and blueprint sketches, above the slogan
-    “Forward to the stars”.
-accent: '#f75404'         # couleur des rayons de l'affiche
+    Berserker poster: a mechanical centaur archer, galloping to the right, draws a large bow, ready
+    to shoot an arrow of red-orange light whose tip bursts into a star. Its riveted cream armour
+    reveals round joints and red-orange and midnight-blue parts. Its head is a horse skull with a
+    glowing eye, crowned with antlers; its mane and tail stream like orange flames. Its hooves tread
+    cream and black dust clouds, on a slope that runs down to the right. Behind it, a huge cream full
+    moon, broad orange rays and a midnight-blue sky covered with technical drawings in pale lines.
+    Retro-style poster in flat colours, on a worn cream plate with rounded corners. At the bottom,
+    the title “Berserker” in huge red letters on black, the slogan “Forward to the stars” and the
+    signature zUrp Astronomics.
+accent: '#fd7302'         # couleur des rayons de l'affiche
