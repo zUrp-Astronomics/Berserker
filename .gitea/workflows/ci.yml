@@ -24,8 +24,8 @@ name: CI
 # langages courants. Le checkout marche, et un projet python/bash/go n'a RIEN à configurer.
 #
 # ⚠ SI CETTE CI TE BLOQUE, LE FIX SE CONSOMME IMMÉDIATEMENT. Le runner joue le `ci.yml` du commit
-# TESTÉ — la tête de ta branche, pour `push` comme pour `pull_request` (le merge-ref porte la
-# version du head). Corriger ce fichier DANS ta branche et repousser suffit : la PR se débloque
+# TESTÉ — la tête de ta branche, pour `workflow_dispatch` comme pour `pull_request` (le merge-ref
+# porte la version du head). Corriger ce fichier DANS ta branche et repousser suffit : la PR se débloque
 # elle-même. Il n'y a rien à merger d'abord, rien à sortir de la PR, et pas de chicken-egg.
 #
 # ⚠ IL TE MANQUE UN LANGAGE ? UNE ACTION DE SETUP, COMME TOUT LE MONDE. C'est le mécanisme
@@ -56,12 +56,21 @@ name: CI
 # mono-langage (ex. `python:3-slim`) c'est plus rapide qu'un setup. Vérifie qu'elle porte node si
 # tu gardes `checkout` — sinon repli : `git clone` manuel avec le token du job.
 
-# Une branche de PR tourne UNE fois (pull_request) ; main tourne sur chaque fusion, qui y pose un
-# commit neuf. `workflow_dispatch` : l'essai CI d'un producteur (`ci_trial`) lance ce workflow sur sa
-# branche de livraison avant d'ouvrir la PR.
+# CE QUI DÉCLENCHE CE WORKFLOW :
+#   - `schedule` : `main`, une fois par jour (02:17 UTC), sur sa pointe du moment ;
+#   - `pull_request` : la tête d'une PR, dont la protection de `main` exige le statut `CI / *` ;
+#   - `workflow_dispatch` : l'essai CI d'un producteur (`ci_trial`), sur sa branche de livraison.
+#
+# POURQUOI `main` EST EN QUOTIDIEN. Le runner est commun à tous les projets de la fleet, et y rejouer
+# la CI de `main` après chaque merge pesait 15 % de sa charge (mesure du 11 au 15 novembre 2026). Un
+# run par jour garde le signal, avec un jour de retard au plus : un rouge sur `main` réveille
+# l'architecte du projet.
+#
+# Le run quotidien joue MÊME SI `main` n'a pas bougé, et c'est voulu : le contrôle de l'org télécharge
+# ses règles à chaque run, donc un commit vert hier peut être rouge aujourd'hui.
 on:
-  push:
-    branches: [main]
+  schedule:
+    - cron: '17 2 * * *'
   pull_request:
   workflow_dispatch:
 
